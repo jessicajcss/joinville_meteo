@@ -20,15 +20,15 @@
    "year": "2026",
    "csv": "grade_2026.csv",
    "gz": "grade_2026.csv.gz",
-   "rows": 876400,
+   "rows": 883600,
    "first": "2026-07-26 04:00",
-   "last": "2026-12-08 21:00",
-   "bytes_csv": 77202569,
-   "bytes_gz": 9746279
+   "last": "2026-12-09 21:00",
+   "bytes_csv": 77835818,
+   "bytes_gz": 9824929
   }
  ],
- "total_rows": 876400,
+ "total_rows": 883600,
  "unit_note": "rain_mm_h mm/h; temp_degC °C; u10/v10/wind_ms m/s; wind_dir_deg deg (from).",
  "tz_note": "valid_time_local = Joinville local (UTC-3); run_time_utc = model cycle in UTC.",
- "generated_at": "2026-12-06T18:00:52Z"
+ "generated_at": "2026-12-07T23:01:28Z"
 }
