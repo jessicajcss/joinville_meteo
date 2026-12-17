@@ -1,8 +1,8 @@
 id,name,area_km2,coverage_pct,rain_total_mm,rain_peak_mm_h,temp_mean_degC,temp_min_degC,temp_max_degC,wind_mean_ms,wind_max_ms,wind_dir_deg,rh2_mean_pct,run_time_utc,window_local,source
-1,Bacia Hidrográfica do Cubatão (sub-bacia),489.72,100.0,8.009,0.584,21.1,17.1,26.7,3.19,5.45,58,86.8,2026-12-16 00:00:00,2026-12-15 22:00 .. 2026-12-18 21:00,CPTEC/INPE WRF AMS 7km
-7,Bacia Hidrográfica do Itapocuzinho,390.36,100.0,7.274,0.849,21.7,16.4,27.8,2.82,5.49,76,85.1,2026-12-16 00:00:00,2026-12-15 22:00 .. 2026-12-18 21:00,CPTEC/INPE WRF AMS 7km
-6,Bacia Hidrográfica do Piraí,578.87,100.0,5.373,1.24,23.1,17.7,28.4,2.67,5.08,83,82.6,2026-12-16 00:00:00,2026-12-15 22:00 .. 2026-12-18 21:00,CPTEC/INPE WRF AMS 7km
-2,Bacia Hidrográfica do Palmital,343.86,100.0,4.757,0.828,22.6,17.9,27.5,2.96,5.24,69,84.7,2026-12-16 00:00:00,2026-12-15 22:00 .. 2026-12-18 21:00,CPTEC/INPE WRF AMS 7km
-4,Bacia Hidrográfica do Rio Cachoeira,74.11,100.0,4.741,0.804,23.9,19.7,28.2,2.85,5.09,79,78.1,2026-12-16 00:00:00,2026-12-15 22:00 .. 2026-12-18 21:00,CPTEC/INPE WRF AMS 7km
-5,Bacia Hidrográfica da vertente sul,79.06,100.0,4.049,0.716,23.8,19.7,27.1,2.98,4.87,75,81.8,2026-12-16 00:00:00,2026-12-15 22:00 .. 2026-12-18 21:00,CPTEC/INPE WRF AMS 7km
-3,Bacias independentes da vertente leste,135.57,100.0,3.266,0.501,23.6,19.7,26.4,3.23,5.09,74,84.6,2026-12-16 00:00:00,2026-12-15 22:00 .. 2026-12-18 21:00,CPTEC/INPE WRF AMS 7km
+7,Bacia Hidrográfica do Itapocuzinho,390.36,100.0,26.005,7.054,22.1,16.8,29.9,2.16,5.71,38,87.8,2026-12-17 00:00:00,2026-12-16 22:00 .. 2026-12-19 21:00,CPTEC/INPE WRF AMS 7km
+6,Bacia Hidrográfica do Piraí,578.87,100.0,20.017,6.505,23.3,18.3,29.4,2.2,4.99,57,87.1,2026-12-17 00:00:00,2026-12-16 22:00 .. 2026-12-19 21:00,CPTEC/INPE WRF AMS 7km
+1,Bacia Hidrográfica do Cubatão (sub-bacia),489.72,100.0,18.146,3.706,21.7,17.3,28.1,2.55,5.15,20,89.1,2026-12-17 00:00:00,2026-12-16 22:00 .. 2026-12-19 21:00,CPTEC/INPE WRF AMS 7km
+4,Bacia Hidrográfica do Rio Cachoeira,74.11,100.0,13.325,5.611,23.9,19.8,29.5,2.53,5.08,54,84.6,2026-12-17 00:00:00,2026-12-16 22:00 .. 2026-12-19 21:00,CPTEC/INPE WRF AMS 7km
+2,Bacia Hidrográfica do Palmital,343.86,100.0,12.921,4.359,22.8,18.1,28.5,2.36,4.34,50,89.7,2026-12-17 00:00:00,2026-12-16 22:00 .. 2026-12-19 21:00,CPTEC/INPE WRF AMS 7km
+3,Bacias independentes da vertente leste,135.57,100.0,7.467,3.749,23.7,20.5,27.5,2.86,5.12,51,89.4,2026-12-17 00:00:00,2026-12-16 22:00 .. 2026-12-19 21:00,CPTEC/INPE WRF AMS 7km
+5,Bacia Hidrográfica da vertente sul,79.06,100.0,6.768,2.966,23.8,20.4,28.8,2.67,5.11,50,87.5,2026-12-17 00:00:00,2026-12-16 22:00 .. 2026-12-19 21:00,CPTEC/INPE WRF AMS 7km
