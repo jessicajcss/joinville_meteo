@@ -1,505 +1,505 @@
 basin,id,valid_time_local,lead_h,precip_mm_h,accum_mm,t2m_degC,wspd_ms
-Bacia Hidrográfica do Palmital,2,2026-12-29 22:00,1,0.002,0.002,22.69,0.65
-Bacia Hidrográfica do Palmital,2,2026-12-29 23:00,2,0.001,0.003,23.14,1.8
-Bacia Hidrográfica do Palmital,2,2026-12-30 00:00,3,0.006,0.009,23.33,1.56
-Bacia Hidrográfica do Palmital,2,2026-12-30 01:00,4,0.009,0.018,22.55,2.04
-Bacia Hidrográfica do Palmital,2,2026-12-30 02:00,5,0.001,0.019,22.56,2.44
-Bacia Hidrográfica do Palmital,2,2026-12-30 03:00,6,0.001,0.02,22.38,2.24
-Bacia Hidrográfica do Palmital,2,2026-12-30 04:00,7,0.0,0.02,22.0,2.33
-Bacia Hidrográfica do Palmital,2,2026-12-30 05:00,8,0.0,0.02,21.58,2.22
-Bacia Hidrográfica do Palmital,2,2026-12-30 06:00,9,0.0,0.02,21.68,2.16
-Bacia Hidrográfica do Palmital,2,2026-12-30 07:00,10,0.007,0.027,23.53,1.43
-Bacia Hidrográfica do Palmital,2,2026-12-30 08:00,11,0.012,0.039,25.21,2.7
-Bacia Hidrográfica do Palmital,2,2026-12-30 09:00,12,0.007,0.046,27.2,3.22
-Bacia Hidrográfica do Palmital,2,2026-12-30 10:00,13,0.0,0.046,28.73,3.42
-Bacia Hidrográfica do Palmital,2,2026-12-30 11:00,14,0.0,0.046,29.99,3.6
-Bacia Hidrográfica do Palmital,2,2026-12-30 12:00,15,0.007,0.053,31.19,3.79
-Bacia Hidrográfica do Palmital,2,2026-12-30 13:00,16,0.009,0.062,31.51,4.21
-Bacia Hidrográfica do Palmital,2,2026-12-30 14:00,17,0.018,0.08,32.12,3.91
-Bacia Hidrográfica do Palmital,2,2026-12-30 15:00,18,0.004,0.084,32.07,3.72
-Bacia Hidrográfica do Palmital,2,2026-12-30 16:00,19,0.022,0.106,31.23,3.84
-Bacia Hidrográfica do Palmital,2,2026-12-30 17:00,20,0.0,0.106,30.15,3.39
-Bacia Hidrográfica do Palmital,2,2026-12-30 18:00,21,0.0,0.106,29.24,3.37
-Bacia Hidrográfica do Palmital,2,2026-12-30 19:00,22,0.0,0.106,27.73,2.53
-Bacia Hidrográfica do Palmital,2,2026-12-30 20:00,23,0.0,0.106,25.85,2.26
-Bacia Hidrográfica do Palmital,2,2026-12-30 21:00,24,0.0,0.106,25.47,2.38
-Bacia Hidrográfica do Palmital,2,2026-12-30 22:00,25,0.0,0.106,25.35,2.48
-Bacia Hidrográfica do Palmital,2,2026-12-30 23:00,26,0.0,0.106,25.2,2.53
-Bacia Hidrográfica do Palmital,2,2026-12-31 00:00,27,0.0,0.106,25.16,2.28
-Bacia Hidrográfica do Palmital,2,2026-12-31 01:00,28,0.001,0.107,25.13,2.44
-Bacia Hidrográfica do Palmital,2,2026-12-31 02:00,29,0.0,0.107,25.15,2.63
-Bacia Hidrográfica do Palmital,2,2026-12-31 03:00,30,0.0,0.107,24.89,2.55
-Bacia Hidrográfica do Palmital,2,2026-12-31 04:00,31,0.0,0.107,24.44,2.48
-Bacia Hidrográfica do Palmital,2,2026-12-31 05:00,32,0.0,0.107,24.02,2.87
-Bacia Hidrográfica do Palmital,2,2026-12-31 06:00,33,0.0,0.107,23.35,2.65
-Bacia Hidrográfica do Palmital,2,2026-12-31 07:00,34,0.005,0.112,25.21,3.7
-Bacia Hidrográfica do Palmital,2,2026-12-31 08:00,35,0.021,0.133,26.39,3.88
-Bacia Hidrográfica do Palmital,2,2026-12-31 09:00,36,0.015,0.148,26.84,5.25
-Bacia Hidrográfica do Palmital,2,2026-12-31 10:00,37,0.033,0.181,26.87,5.76
-Bacia Hidrográfica do Palmital,2,2026-12-31 11:00,38,0.01,0.191,26.9,5.22
-Bacia Hidrográfica do Palmital,2,2026-12-31 12:00,39,0.0,0.191,27.38,5.26
-Bacia Hidrográfica do Palmital,2,2026-12-31 13:00,40,0.0,0.191,27.54,4.82
-Bacia Hidrográfica do Palmital,2,2026-12-31 14:00,41,0.0,0.191,28.06,4.65
-Bacia Hidrográfica do Palmital,2,2026-12-31 15:00,42,0.0,0.191,28.04,4.23
-Bacia Hidrográfica do Palmital,2,2026-12-31 16:00,43,0.0,0.191,27.61,4.86
-Bacia Hidrográfica do Palmital,2,2026-12-31 17:00,44,0.0,0.191,26.39,5.06
-Bacia Hidrográfica do Palmital,2,2026-12-31 18:00,45,0.001,0.192,24.76,4.82
-Bacia Hidrográfica do Palmital,2,2026-12-31 19:00,46,0.015,0.207,23.39,4.65
-Bacia Hidrográfica do Palmital,2,2026-12-31 20:00,47,0.002,0.209,22.71,3.27
-Bacia Hidrográfica do Palmital,2,2026-12-31 21:00,48,0.003,0.212,22.51,2.41
-Bacia Hidrográfica do Palmital,2,2026-12-31 22:00,49,0.013,0.225,22.33,2.32
-Bacia Hidrográfica do Palmital,2,2026-12-31 23:00,50,0.019,0.244,22.22,1.96
-Bacia Hidrográfica do Palmital,2,2027-01-01 00:00,51,0.026,0.27,22.26,2.16
-Bacia Hidrográfica do Palmital,2,2027-01-01 01:00,52,0.009,0.279,22.22,2.15
-Bacia Hidrográfica do Palmital,2,2027-01-01 02:00,53,0.003,0.282,22.07,2.19
-Bacia Hidrográfica do Palmital,2,2027-01-01 03:00,54,0.003,0.285,21.96,2.3
-Bacia Hidrográfica do Palmital,2,2027-01-01 04:00,55,0.0,0.285,21.9,2.2
-Bacia Hidrográfica do Palmital,2,2027-01-01 05:00,56,0.0,0.285,21.33,2.5
-Bacia Hidrográfica do Palmital,2,2027-01-01 06:00,57,0.0,0.285,20.58,2.64
-Bacia Hidrográfica do Palmital,2,2027-01-01 07:00,58,0.014,0.299,22.53,2.07
-Bacia Hidrográfica do Palmital,2,2027-01-01 08:00,59,0.039,0.338,23.91,1.48
-Bacia Hidrográfica do Palmital,2,2027-01-01 09:00,60,0.046,0.384,24.98,1.88
-Bacia Hidrográfica do Palmital,2,2027-01-01 10:00,61,0.023,0.407,24.66,2.24
-Bacia Hidrográfica do Palmital,2,2027-01-01 11:00,62,0.031,0.438,24.95,2.18
-Bacia Hidrográfica do Palmital,2,2027-01-01 12:00,63,0.092,0.53,25.31,2.39
-Bacia Hidrográfica do Palmital,2,2027-01-01 13:00,64,0.068,0.598,25.26,2.71
-Bacia Hidrográfica do Palmital,2,2027-01-01 14:00,65,0.063,0.661,24.99,3.23
-Bacia Hidrográfica do Palmital,2,2027-01-01 15:00,66,0.18,0.841,23.83,3.21
-Bacia Hidrográfica do Palmital,2,2027-01-01 16:00,67,0.282,1.123,23.33,3.1
-Bacia Hidrográfica do Palmital,2,2027-01-01 17:00,68,0.253,1.376,22.96,3.49
-Bacia Hidrográfica do Palmital,2,2027-01-01 18:00,69,0.276,1.652,22.64,3.67
-Bacia Hidrográfica do Palmital,2,2027-01-01 19:00,70,0.321,1.973,22.39,3.23
-Bacia Hidrográfica do Palmital,2,2027-01-01 20:00,71,0.536,2.509,22.28,2.58
-Bacia Hidrográfica do Palmital,2,2027-01-01 21:00,72,0.316,2.825,22.3,3.18
-Bacias independentes da vertente leste,3,2026-12-29 22:00,1,0.02,0.02,24.46,1.43
-Bacias independentes da vertente leste,3,2026-12-29 23:00,2,0.001,0.021,24.31,2.02
-Bacias independentes da vertente leste,3,2026-12-30 00:00,3,0.008,0.029,23.96,1.44
-Bacias independentes da vertente leste,3,2026-12-30 01:00,4,0.004,0.033,23.82,1.35
-Bacias independentes da vertente leste,3,2026-12-30 02:00,5,0.003,0.036,23.8,0.75
-Bacias independentes da vertente leste,3,2026-12-30 03:00,6,0.002,0.038,23.61,0.8
-Bacias independentes da vertente leste,3,2026-12-30 04:00,7,0.005,0.043,23.4,0.89
-Bacias independentes da vertente leste,3,2026-12-30 05:00,8,0.004,0.047,23.5,1.18
-Bacias independentes da vertente leste,3,2026-12-30 06:00,9,0.012,0.059,23.68,0.84
-Bacias independentes da vertente leste,3,2026-12-30 07:00,10,0.047,0.106,24.22,1.04
-Bacias independentes da vertente leste,3,2026-12-30 08:00,11,0.04,0.146,24.96,1.65
-Bacias independentes da vertente leste,3,2026-12-30 09:00,12,0.039,0.185,26.35,2.48
-Bacias independentes da vertente leste,3,2026-12-30 10:00,13,0.003,0.188,27.96,2.9
-Bacias independentes da vertente leste,3,2026-12-30 11:00,14,0.0,0.188,28.52,3.52
-Bacias independentes da vertente leste,3,2026-12-30 12:00,15,0.0,0.188,28.8,4.08
-Bacias independentes da vertente leste,3,2026-12-30 13:00,16,0.0,0.188,28.65,4.53
-Bacias independentes da vertente leste,3,2026-12-30 14:00,17,0.0,0.188,28.64,4.27
-Bacias independentes da vertente leste,3,2026-12-30 15:00,18,0.0,0.188,28.76,4.49
-Bacias independentes da vertente leste,3,2026-12-30 16:00,19,0.0,0.188,28.51,4.2
-Bacias independentes da vertente leste,3,2026-12-30 17:00,20,0.0,0.188,28.07,4.11
-Bacias independentes da vertente leste,3,2026-12-30 18:00,21,0.0,0.188,27.62,3.78
-Bacias independentes da vertente leste,3,2026-12-30 19:00,22,0.0,0.188,26.85,3.35
-Bacias independentes da vertente leste,3,2026-12-30 20:00,23,0.0,0.188,25.95,3.24
-Bacias independentes da vertente leste,3,2026-12-30 21:00,24,0.0,0.188,25.82,3.51
-Bacias independentes da vertente leste,3,2026-12-30 22:00,25,0.0,0.188,25.73,3.3
-Bacias independentes da vertente leste,3,2026-12-30 23:00,26,0.0,0.188,25.52,2.52
-Bacias independentes da vertente leste,3,2026-12-31 00:00,27,0.0,0.188,25.15,1.55
-Bacias independentes da vertente leste,3,2026-12-31 01:00,28,0.001,0.189,24.9,1.36
-Bacias independentes da vertente leste,3,2026-12-31 02:00,29,0.0,0.189,24.62,0.5
-Bacias independentes da vertente leste,3,2026-12-31 03:00,30,0.0,0.189,24.38,1.95
-Bacias independentes da vertente leste,3,2026-12-31 04:00,31,0.0,0.189,24.18,2.5
-Bacias independentes da vertente leste,3,2026-12-31 05:00,32,0.001,0.19,24.01,3.31
-Bacias independentes da vertente leste,3,2026-12-31 06:00,33,0.003,0.193,24.01,4.05
-Bacias independentes da vertente leste,3,2026-12-31 07:00,34,0.034,0.227,25.52,4.62
-Bacias independentes da vertente leste,3,2026-12-31 08:00,35,0.06,0.287,25.93,3.85
-Bacias independentes da vertente leste,3,2026-12-31 09:00,36,0.048,0.335,26.3,4.67
-Bacias independentes da vertente leste,3,2026-12-31 10:00,37,0.034,0.369,26.72,5.42
-Bacias independentes da vertente leste,3,2026-12-31 11:00,38,0.002,0.371,27.76,5.87
-Bacias independentes da vertente leste,3,2026-12-31 12:00,39,0.0,0.371,28.12,5.6
-Bacias independentes da vertente leste,3,2026-12-31 13:00,40,0.0,0.371,28.41,5.48
-Bacias independentes da vertente leste,3,2026-12-31 14:00,41,0.0,0.371,28.4,4.78
-Bacias independentes da vertente leste,3,2026-12-31 15:00,42,0.0,0.371,28.2,4.14
-Bacias independentes da vertente leste,3,2026-12-31 16:00,43,0.0,0.371,27.76,4.61
-Bacias independentes da vertente leste,3,2026-12-31 17:00,44,0.002,0.373,27.0,5.35
-Bacias independentes da vertente leste,3,2026-12-31 18:00,45,0.004,0.377,25.83,5.56
-Bacias independentes da vertente leste,3,2026-12-31 19:00,46,0.0,0.377,25.02,4.22
-Bacias independentes da vertente leste,3,2026-12-31 20:00,47,0.003,0.38,24.58,3.38
-Bacias independentes da vertente leste,3,2026-12-31 21:00,48,0.004,0.384,24.36,2.95
-Bacias independentes da vertente leste,3,2026-12-31 22:00,49,0.009,0.393,24.48,2.84
-Bacias independentes da vertente leste,3,2026-12-31 23:00,50,0.022,0.415,24.34,2.65
-Bacias independentes da vertente leste,3,2027-01-01 00:00,51,0.022,0.437,24.27,2.52
-Bacias independentes da vertente leste,3,2027-01-01 01:00,52,0.005,0.442,24.2,2.61
-Bacias independentes da vertente leste,3,2027-01-01 02:00,53,0.006,0.448,24.05,2.65
-Bacias independentes da vertente leste,3,2027-01-01 03:00,54,0.008,0.456,23.89,2.75
-Bacias independentes da vertente leste,3,2027-01-01 04:00,55,0.002,0.458,23.71,2.75
-Bacias independentes da vertente leste,3,2027-01-01 05:00,56,0.0,0.458,23.27,3.1
-Bacias independentes da vertente leste,3,2027-01-01 06:00,57,0.0,0.458,22.89,3.11
-Bacias independentes da vertente leste,3,2027-01-01 07:00,58,0.014,0.472,23.99,2.75
-Bacias independentes da vertente leste,3,2027-01-01 08:00,59,0.08,0.552,25.14,1.99
-Bacias independentes da vertente leste,3,2027-01-01 09:00,60,0.054,0.606,25.75,1.67
-Bacias independentes da vertente leste,3,2027-01-01 10:00,61,0.032,0.638,26.08,2.11
-Bacias independentes da vertente leste,3,2027-01-01 11:00,62,0.043,0.681,26.39,2.64
-Bacias independentes da vertente leste,3,2027-01-01 12:00,63,0.028,0.709,26.11,3.45
-Bacias independentes da vertente leste,3,2027-01-01 13:00,64,0.028,0.737,26.09,3.78
-Bacias independentes da vertente leste,3,2027-01-01 14:00,65,0.023,0.76,25.79,4.57
-Bacias independentes da vertente leste,3,2027-01-01 15:00,66,0.047,0.807,25.29,4.46
-Bacias independentes da vertente leste,3,2027-01-01 16:00,67,0.111,0.918,25.26,4.6
-Bacias independentes da vertente leste,3,2027-01-01 17:00,68,0.138,1.056,25.11,4.59
-Bacias independentes da vertente leste,3,2027-01-01 18:00,69,0.107,1.163,24.78,4.62
-Bacias independentes da vertente leste,3,2027-01-01 19:00,70,0.021,1.184,24.49,4.8
-Bacias independentes da vertente leste,3,2027-01-01 20:00,71,0.079,1.263,24.3,3.92
-Bacias independentes da vertente leste,3,2027-01-01 21:00,72,0.451,1.714,24.14,3.81
-Bacia Hidrográfica da vertente sul,5,2026-12-29 22:00,1,0.071,0.071,23.94,0.55
-Bacia Hidrográfica da vertente sul,5,2026-12-29 23:00,2,0.001,0.072,23.75,1.91
-Bacia Hidrográfica da vertente sul,5,2026-12-30 00:00,3,0.017,0.089,23.62,1.48
-Bacia Hidrográfica da vertente sul,5,2026-12-30 01:00,4,0.01,0.099,23.45,1.45
-Bacia Hidrográfica da vertente sul,5,2026-12-30 02:00,5,0.005,0.104,23.38,0.65
-Bacia Hidrográfica da vertente sul,5,2026-12-30 03:00,6,0.006,0.11,23.11,0.93
-Bacia Hidrográfica da vertente sul,5,2026-12-30 04:00,7,0.002,0.112,23.04,1.24
-Bacia Hidrográfica da vertente sul,5,2026-12-30 05:00,8,0.002,0.114,23.06,1.28
-Bacia Hidrográfica da vertente sul,5,2026-12-30 06:00,9,0.008,0.122,23.13,0.98
-Bacia Hidrográfica da vertente sul,5,2026-12-30 07:00,10,0.043,0.165,23.7,0.98
-Bacia Hidrográfica da vertente sul,5,2026-12-30 08:00,11,0.029,0.194,24.55,1.36
-Bacia Hidrográfica da vertente sul,5,2026-12-30 09:00,12,0.014,0.208,26.3,2.39
-Bacia Hidrográfica da vertente sul,5,2026-12-30 10:00,13,0.004,0.212,28.36,2.87
-Bacia Hidrográfica da vertente sul,5,2026-12-30 11:00,14,0.0,0.212,29.26,3.26
-Bacia Hidrográfica da vertente sul,5,2026-12-30 12:00,15,0.0,0.212,29.89,3.62
-Bacia Hidrográfica da vertente sul,5,2026-12-30 13:00,16,0.0,0.212,29.85,4.02
-Bacia Hidrográfica da vertente sul,5,2026-12-30 14:00,17,0.0,0.212,29.55,3.77
-Bacia Hidrográfica da vertente sul,5,2026-12-30 15:00,18,0.0,0.212,29.86,3.82
-Bacia Hidrográfica da vertente sul,5,2026-12-30 16:00,19,0.0,0.212,29.68,3.66
-Bacia Hidrográfica da vertente sul,5,2026-12-30 17:00,20,0.0,0.212,28.98,3.94
-Bacia Hidrográfica da vertente sul,5,2026-12-30 18:00,21,0.0,0.212,28.27,3.73
-Bacia Hidrográfica da vertente sul,5,2026-12-30 19:00,22,0.0,0.212,27.26,3.04
-Bacia Hidrográfica da vertente sul,5,2026-12-30 20:00,23,0.0,0.212,26.2,2.59
-Bacia Hidrográfica da vertente sul,5,2026-12-30 21:00,24,0.0,0.212,25.84,2.7
-Bacia Hidrográfica da vertente sul,5,2026-12-30 22:00,25,0.0,0.212,25.57,2.34
-Bacia Hidrográfica da vertente sul,5,2026-12-30 23:00,26,0.0,0.212,25.21,1.36
-Bacia Hidrográfica da vertente sul,5,2026-12-31 00:00,27,0.0,0.212,24.96,0.96
-Bacia Hidrográfica da vertente sul,5,2026-12-31 01:00,28,0.001,0.213,24.56,0.82
-Bacia Hidrográfica da vertente sul,5,2026-12-31 02:00,29,0.0,0.213,24.18,1.51
-Bacia Hidrográfica da vertente sul,5,2026-12-31 03:00,30,0.0,0.213,24.14,2.04
-Bacia Hidrográfica da vertente sul,5,2026-12-31 04:00,31,0.0,0.213,23.96,2.41
-Bacia Hidrográfica da vertente sul,5,2026-12-31 05:00,32,0.0,0.213,23.86,3.12
-Bacia Hidrográfica da vertente sul,5,2026-12-31 06:00,33,0.004,0.217,23.94,3.33
-Bacia Hidrográfica da vertente sul,5,2026-12-31 07:00,34,0.054,0.271,25.22,3.78
-Bacia Hidrográfica da vertente sul,5,2026-12-31 08:00,35,0.082,0.353,25.64,3.11
-Bacia Hidrográfica da vertente sul,5,2026-12-31 09:00,36,0.079,0.432,26.27,3.91
-Bacia Hidrográfica da vertente sul,5,2026-12-31 10:00,37,0.037,0.469,27.07,4.56
-Bacia Hidrográfica da vertente sul,5,2026-12-31 11:00,38,0.001,0.47,28.29,5.09
-Bacia Hidrográfica da vertente sul,5,2026-12-31 12:00,39,0.0,0.47,28.37,4.97
-Bacia Hidrográfica da vertente sul,5,2026-12-31 13:00,40,0.0,0.47,29.15,5.14
-Bacia Hidrográfica da vertente sul,5,2026-12-31 14:00,41,0.0,0.47,29.18,4.47
-Bacia Hidrográfica da vertente sul,5,2026-12-31 15:00,42,0.0,0.47,28.92,4.25
-Bacia Hidrográfica da vertente sul,5,2026-12-31 16:00,43,0.0,0.47,28.13,4.75
-Bacia Hidrográfica da vertente sul,5,2026-12-31 17:00,44,0.0,0.47,27.2,5.0
-Bacia Hidrográfica da vertente sul,5,2026-12-31 18:00,45,0.004,0.474,25.62,4.83
-Bacia Hidrográfica da vertente sul,5,2026-12-31 19:00,46,0.0,0.474,24.84,3.47
-Bacia Hidrográfica da vertente sul,5,2026-12-31 20:00,47,0.0,0.474,24.17,2.57
-Bacia Hidrográfica da vertente sul,5,2026-12-31 21:00,48,0.004,0.478,23.95,2.4
-Bacia Hidrográfica da vertente sul,5,2026-12-31 22:00,49,0.005,0.483,24.2,2.23
-Bacia Hidrográfica da vertente sul,5,2026-12-31 23:00,50,0.019,0.502,24.1,2.0
-Bacia Hidrográfica da vertente sul,5,2027-01-01 00:00,51,0.007,0.509,24.03,1.87
-Bacia Hidrográfica da vertente sul,5,2027-01-01 01:00,52,0.0,0.509,23.91,2.18
-Bacia Hidrográfica da vertente sul,5,2027-01-01 02:00,53,0.0,0.509,23.75,2.21
-Bacia Hidrográfica da vertente sul,5,2027-01-01 03:00,54,0.004,0.513,23.58,2.35
-Bacia Hidrográfica da vertente sul,5,2027-01-01 04:00,55,0.0,0.513,23.41,2.37
-Bacia Hidrográfica da vertente sul,5,2027-01-01 05:00,56,0.0,0.513,22.99,2.76
-Bacia Hidrográfica da vertente sul,5,2027-01-01 06:00,57,0.0,0.513,22.76,2.49
-Bacia Hidrográfica da vertente sul,5,2027-01-01 07:00,58,0.007,0.52,23.77,2.21
-Bacia Hidrográfica da vertente sul,5,2027-01-01 08:00,59,0.032,0.552,25.18,1.46
-Bacia Hidrográfica da vertente sul,5,2027-01-01 09:00,60,0.126,0.678,26.38,1.71
-Bacia Hidrográfica da vertente sul,5,2027-01-01 10:00,61,0.093,0.771,26.67,2.3
-Bacia Hidrográfica da vertente sul,5,2027-01-01 11:00,62,0.091,0.862,26.9,2.33
-Bacia Hidrográfica da vertente sul,5,2027-01-01 12:00,63,0.086,0.948,26.22,3.26
-Bacia Hidrográfica da vertente sul,5,2027-01-01 13:00,64,0.054,1.002,26.38,3.22
-Bacia Hidrográfica da vertente sul,5,2027-01-01 14:00,65,0.029,1.031,26.35,3.84
-Bacia Hidrográfica da vertente sul,5,2027-01-01 15:00,66,0.051,1.082,25.61,3.84
-Bacia Hidrográfica da vertente sul,5,2027-01-01 16:00,67,0.21,1.292,25.23,4.14
-Bacia Hidrográfica da vertente sul,5,2027-01-01 17:00,68,0.257,1.549,24.92,3.9
-Bacia Hidrográfica da vertente sul,5,2027-01-01 18:00,69,0.132,1.681,24.61,4.03
-Bacia Hidrográfica da vertente sul,5,2027-01-01 19:00,70,0.009,1.69,24.26,4.01
-Bacia Hidrográfica da vertente sul,5,2027-01-01 20:00,71,0.06,1.75,24.09,2.99
-Bacia Hidrográfica da vertente sul,5,2027-01-01 21:00,72,0.59,2.34,23.87,3.2
-Bacia Hidrográfica do Piraí,6,2026-12-29 22:00,1,0.177,0.177,22.77,0.51
-Bacia Hidrográfica do Piraí,6,2026-12-29 23:00,2,0.019,0.196,23.06,1.72
-Bacia Hidrográfica do Piraí,6,2026-12-30 00:00,3,0.02,0.216,23.25,0.96
-Bacia Hidrográfica do Piraí,6,2026-12-30 01:00,4,0.12,0.336,22.92,1.48
-Bacia Hidrográfica do Piraí,6,2026-12-30 02:00,5,0.029,0.365,22.77,1.34
-Bacia Hidrográfica do Piraí,6,2026-12-30 03:00,6,0.004,0.369,22.43,0.78
-Bacia Hidrográfica do Piraí,6,2026-12-30 04:00,7,0.002,0.371,22.31,1.36
-Bacia Hidrográfica do Piraí,6,2026-12-30 05:00,8,0.001,0.372,22.18,1.01
-Bacia Hidrográfica do Piraí,6,2026-12-30 06:00,9,0.004,0.376,22.2,1.26
-Bacia Hidrográfica do Piraí,6,2026-12-30 07:00,10,0.018,0.394,23.44,1.28
-Bacia Hidrográfica do Piraí,6,2026-12-30 08:00,11,0.016,0.41,24.91,2.07
-Bacia Hidrográfica do Piraí,6,2026-12-30 09:00,12,0.027,0.437,26.71,2.69
-Bacia Hidrográfica do Piraí,6,2026-12-30 10:00,13,0.004,0.441,28.62,2.9
-Bacia Hidrográfica do Piraí,6,2026-12-30 11:00,14,0.002,0.443,30.1,3.03
-Bacia Hidrográfica do Piraí,6,2026-12-30 12:00,15,0.006,0.449,31.3,3.31
-Bacia Hidrográfica do Piraí,6,2026-12-30 13:00,16,0.017,0.466,31.83,3.74
-Bacia Hidrográfica do Piraí,6,2026-12-30 14:00,17,0.003,0.469,31.74,3.89
-Bacia Hidrográfica do Piraí,6,2026-12-30 15:00,18,0.01,0.479,31.67,3.69
-Bacia Hidrográfica do Piraí,6,2026-12-30 16:00,19,0.04,0.519,31.46,3.56
-Bacia Hidrográfica do Piraí,6,2026-12-30 17:00,20,0.0,0.519,30.51,4.03
-Bacia Hidrográfica do Piraí,6,2026-12-30 18:00,21,0.0,0.519,29.41,3.52
-Bacia Hidrográfica do Piraí,6,2026-12-30 19:00,22,0.0,0.519,27.95,2.65
-Bacia Hidrográfica do Piraí,6,2026-12-30 20:00,23,0.0,0.519,26.21,2.38
-Bacia Hidrográfica do Piraí,6,2026-12-30 21:00,24,0.0,0.519,25.38,1.98
-Bacia Hidrográfica do Piraí,6,2026-12-30 22:00,25,0.0,0.519,24.9,1.36
-Bacia Hidrográfica do Piraí,6,2026-12-30 23:00,26,0.0,0.519,24.53,0.47
-Bacia Hidrográfica do Piraí,6,2026-12-31 00:00,27,0.0,0.519,24.27,0.6
-Bacia Hidrográfica do Piraí,6,2026-12-31 01:00,28,0.002,0.521,23.98,0.99
-Bacia Hidrográfica do Piraí,6,2026-12-31 02:00,29,0.004,0.525,23.89,1.32
-Bacia Hidrográfica do Piraí,6,2026-12-31 03:00,30,0.004,0.529,23.83,1.76
-Bacia Hidrográfica do Piraí,6,2026-12-31 04:00,31,0.003,0.532,23.73,1.96
-Bacia Hidrográfica do Piraí,6,2026-12-31 05:00,32,0.003,0.535,23.68,2.4
-Bacia Hidrográfica do Piraí,6,2026-12-31 06:00,33,0.005,0.54,23.33,2.16
-Bacia Hidrográfica do Piraí,6,2026-12-31 07:00,34,0.036,0.576,24.7,2.89
-Bacia Hidrográfica do Piraí,6,2026-12-31 08:00,35,0.057,0.633,25.43,2.77
-Bacia Hidrográfica do Piraí,6,2026-12-31 09:00,36,0.07,0.703,26.04,3.74
-Bacia Hidrográfica do Piraí,6,2026-12-31 10:00,37,0.044,0.747,26.69,3.83
-Bacia Hidrográfica do Piraí,6,2026-12-31 11:00,38,0.027,0.774,27.66,3.44
-Bacia Hidrográfica do Piraí,6,2026-12-31 12:00,39,0.017,0.791,28.46,3.5
-Bacia Hidrográfica do Piraí,6,2026-12-31 13:00,40,0.03,0.821,28.99,4.52
-Bacia Hidrográfica do Piraí,6,2026-12-31 14:00,41,0.002,0.823,29.09,4.5
-Bacia Hidrográfica do Piraí,6,2026-12-31 15:00,42,0.0,0.823,28.72,4.76
-Bacia Hidrográfica do Piraí,6,2026-12-31 16:00,43,0.0,0.823,27.8,5.31
-Bacia Hidrográfica do Piraí,6,2026-12-31 17:00,44,0.0,0.823,26.27,4.96
-Bacia Hidrográfica do Piraí,6,2026-12-31 18:00,45,0.001,0.824,24.83,4.7
-Bacia Hidrográfica do Piraí,6,2026-12-31 19:00,46,0.0,0.824,23.85,3.44
-Bacia Hidrográfica do Piraí,6,2026-12-31 20:00,47,0.0,0.824,23.23,1.92
-Bacia Hidrográfica do Piraí,6,2026-12-31 21:00,48,0.0,0.824,23.07,1.51
-Bacia Hidrográfica do Piraí,6,2026-12-31 22:00,49,0.021,0.845,22.96,1.41
-Bacia Hidrográfica do Piraí,6,2026-12-31 23:00,50,0.071,0.916,22.87,1.32
-Bacia Hidrográfica do Piraí,6,2027-01-01 00:00,51,0.105,1.021,22.78,1.0
-Bacia Hidrográfica do Piraí,6,2027-01-01 01:00,52,0.046,1.067,22.68,1.07
-Bacia Hidrográfica do Piraí,6,2027-01-01 02:00,53,0.01,1.077,22.46,1.18
-Bacia Hidrográfica do Piraí,6,2027-01-01 03:00,54,0.004,1.081,22.29,1.34
-Bacia Hidrográfica do Piraí,6,2027-01-01 04:00,55,0.0,1.081,21.94,1.65
-Bacia Hidrográfica do Piraí,6,2027-01-01 05:00,56,0.0,1.081,21.55,1.96
-Bacia Hidrográfica do Piraí,6,2027-01-01 06:00,57,0.0,1.081,21.3,1.87
-Bacia Hidrográfica do Piraí,6,2027-01-01 07:00,58,0.032,1.113,22.74,1.48
-Bacia Hidrográfica do Piraí,6,2027-01-01 08:00,59,0.058,1.171,24.34,1.19
-Bacia Hidrográfica do Piraí,6,2027-01-01 09:00,60,0.11,1.281,25.94,2.03
-Bacia Hidrográfica do Piraí,6,2027-01-01 10:00,61,0.127,1.408,26.3,2.49
-Bacia Hidrográfica do Piraí,6,2027-01-01 11:00,62,0.099,1.507,26.18,3.11
-Bacia Hidrográfica do Piraí,6,2027-01-01 12:00,63,0.076,1.583,25.75,3.13
-Bacia Hidrográfica do Piraí,6,2027-01-01 13:00,64,0.063,1.646,25.98,3.04
-Bacia Hidrográfica do Piraí,6,2027-01-01 14:00,65,0.08,1.726,25.28,3.37
-Bacia Hidrográfica do Piraí,6,2027-01-01 15:00,66,0.277,2.003,24.44,3.24
-Bacia Hidrográfica do Piraí,6,2027-01-01 16:00,67,0.4,2.403,23.78,3.17
-Bacia Hidrográfica do Piraí,6,2027-01-01 17:00,68,0.374,2.777,23.54,3.22
-Bacia Hidrográfica do Piraí,6,2027-01-01 18:00,69,0.197,2.974,23.32,3.5
-Bacia Hidrográfica do Piraí,6,2027-01-01 19:00,70,0.125,3.099,22.97,3.47
-Bacia Hidrográfica do Piraí,6,2027-01-01 20:00,71,0.169,3.268,22.8,2.26
-Bacia Hidrográfica do Piraí,6,2027-01-01 21:00,72,0.983,4.251,22.66,2.71
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-29 22:00,1,0.042,0.042,21.06,1.69
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-29 23:00,2,0.003,0.045,22.09,1.97
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 00:00,3,0.035,0.08,22.32,0.89
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 01:00,4,0.097,0.177,22.14,1.36
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 02:00,5,0.016,0.193,21.45,2.23
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 03:00,6,0.0,0.193,20.74,1.8
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 04:00,7,0.0,0.193,20.56,2.19
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 05:00,8,0.0,0.193,20.27,2.15
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 06:00,9,0.0,0.193,20.3,2.44
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 07:00,10,0.0,0.193,22.53,2.17
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 08:00,11,0.001,0.194,25.11,2.36
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 09:00,12,0.001,0.195,27.11,2.52
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 10:00,13,0.0,0.195,28.91,2.82
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 11:00,14,0.102,0.297,30.7,2.45
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 12:00,15,0.104,0.401,32.27,2.54
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 13:00,16,0.12,0.521,33.36,2.87
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 14:00,17,0.027,0.548,33.73,2.98
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 15:00,18,0.036,0.584,33.68,2.8
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 16:00,19,0.19,0.774,33.24,2.33
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 17:00,20,0.064,0.838,32.18,3.0
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 18:00,21,0.015,0.853,30.3,3.31
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 19:00,22,0.003,0.856,28.12,2.53
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 20:00,23,0.0,0.856,25.63,2.15
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 21:00,24,0.002,0.858,24.96,1.78
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 22:00,25,0.001,0.859,24.6,1.61
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 23:00,26,0.001,0.86,24.02,2.1
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 00:00,27,0.0,0.86,23.72,2.74
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 01:00,28,0.001,0.861,23.45,3.02
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 02:00,29,0.001,0.862,23.52,3.39
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 03:00,30,0.0,0.862,23.5,3.3
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 04:00,31,0.0,0.862,23.23,2.95
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 05:00,32,0.0,0.862,22.69,2.86
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 06:00,33,0.0,0.862,21.81,1.97
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 07:00,34,0.012,0.874,24.21,1.88
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 08:00,35,0.031,0.905,24.96,2.74
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 09:00,36,0.029,0.934,24.89,4.22
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 10:00,37,0.034,0.968,25.07,3.69
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 11:00,38,0.036,1.004,25.72,3.36
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 12:00,39,0.074,1.078,27.22,2.74
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 13:00,40,0.078,1.156,27.94,3.65
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 14:00,41,0.062,1.218,27.99,4.66
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 15:00,42,0.012,1.23,27.64,5.07
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 16:00,43,0.0,1.23,26.53,5.65
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 17:00,44,0.0,1.23,24.5,5.71
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 18:00,45,0.0,1.23,22.98,5.04
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 19:00,46,0.0,1.23,21.72,4.71
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 20:00,47,0.0,1.23,21.14,3.61
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 21:00,48,0.0,1.23,20.83,3.0
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 22:00,49,0.002,1.232,20.77,2.89
-Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 23:00,50,0.025,1.257,20.61,2.48
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 00:00,51,0.154,1.411,20.52,1.97
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 01:00,52,0.161,1.572,20.51,1.65
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 02:00,53,0.051,1.623,20.43,1.54
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 03:00,54,0.003,1.626,20.32,1.08
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 04:00,55,0.0,1.626,20.13,0.59
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 05:00,56,0.001,1.627,19.98,0.53
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 06:00,57,0.0,1.627,19.87,0.63
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 07:00,58,0.055,1.682,20.66,1.19
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 08:00,59,0.05,1.732,22.45,2.3
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 09:00,60,0.042,1.774,24.23,2.78
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 10:00,61,0.052,1.826,24.27,2.94
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 11:00,62,0.13,1.956,24.8,3.06
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 12:00,63,0.05,2.006,24.26,3.28
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 13:00,64,0.082,2.088,24.6,2.59
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 14:00,65,0.239,2.327,23.01,3.16
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 15:00,66,0.434,2.761,21.86,2.92
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 16:00,67,0.358,3.119,21.46,2.64
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 17:00,68,0.211,3.33,21.39,2.91
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 18:00,69,0.244,3.574,21.24,3.29
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 19:00,70,0.616,4.19,21.02,3.5
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 20:00,71,0.741,4.931,20.86,2.62
-Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 21:00,72,0.802,5.733,20.82,3.16
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-29 22:00,1,0.006,0.006,20.95,1.55
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-29 23:00,2,0.002,0.008,22.07,2.87
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 00:00,3,0.037,0.045,22.25,1.68
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 01:00,4,0.045,0.09,21.63,1.94
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 02:00,5,0.002,0.092,21.4,2.85
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 03:00,6,0.0,0.092,21.02,2.7
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 04:00,7,0.0,0.092,20.62,2.57
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 05:00,8,0.0,0.092,20.37,2.36
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 06:00,9,0.001,0.093,20.49,2.39
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 07:00,10,0.001,0.094,22.25,2.56
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 08:00,11,0.003,0.097,24.51,2.98
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 09:00,12,0.001,0.098,26.92,3.1
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 10:00,13,0.0,0.098,28.83,3.35
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 11:00,14,0.053,0.151,30.31,3.66
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 12:00,15,0.072,0.223,31.5,3.75
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 13:00,16,0.067,0.29,32.22,3.69
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 14:00,17,0.082,0.372,32.5,3.31
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 15:00,18,0.024,0.396,32.43,3.1
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 16:00,19,0.146,0.542,32.23,2.57
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 17:00,20,0.04,0.582,30.98,2.91
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 18:00,21,0.009,0.591,29.47,3.32
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 19:00,22,0.001,0.592,27.48,2.68
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 20:00,23,0.0,0.592,25.59,2.95
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 21:00,24,0.0,0.592,25.3,3.18
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 22:00,25,0.0,0.592,25.01,3.1
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 23:00,26,0.0,0.592,24.67,3.15
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 00:00,27,0.0,0.592,24.38,3.15
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 01:00,28,0.001,0.593,24.31,3.44
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 02:00,29,0.0,0.593,24.32,3.55
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 03:00,30,0.0,0.593,24.17,3.69
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 04:00,31,0.0,0.593,23.88,3.53
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 05:00,32,0.0,0.593,23.27,3.31
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 06:00,33,0.0,0.593,22.35,2.46
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 07:00,34,0.003,0.596,24.83,1.7
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 08:00,35,0.008,0.604,25.9,2.68
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 09:00,36,0.006,0.61,26.2,4.5
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 10:00,37,0.013,0.623,25.75,4.87
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 11:00,38,0.014,0.637,25.76,4.67
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 12:00,39,0.067,0.704,25.9,4.55
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 13:00,40,0.009,0.713,25.89,4.56
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 14:00,41,0.005,0.718,26.24,4.6
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 15:00,42,0.0,0.718,26.14,4.47
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 16:00,43,0.0,0.718,25.63,5.11
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 17:00,44,0.0,0.718,24.11,5.48
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 18:00,45,0.0,0.718,22.61,5.23
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 19:00,46,0.006,0.724,21.35,5.21
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 20:00,47,0.004,0.728,20.68,4.39
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 21:00,48,0.004,0.732,20.38,3.53
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 22:00,49,0.01,0.742,20.31,3.32
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 23:00,50,0.033,0.775,20.24,3.02
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 00:00,51,0.042,0.817,20.23,2.71
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 01:00,52,0.02,0.837,20.19,2.25
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 02:00,53,0.01,0.847,20.09,2.03
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 03:00,54,0.003,0.85,19.99,1.79
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 04:00,55,0.0,0.85,19.9,1.39
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 05:00,56,0.0,0.85,19.52,1.45
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 06:00,57,0.0,0.85,19.14,1.25
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 07:00,58,0.032,0.882,20.34,1.71
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 08:00,59,0.037,0.919,21.87,2.09
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 09:00,60,0.031,0.95,23.4,2.63
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 10:00,61,0.032,0.982,23.47,2.92
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 11:00,62,0.084,1.066,23.06,2.78
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 12:00,63,0.116,1.182,23.35,2.41
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 13:00,64,0.075,1.257,23.65,2.29
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 14:00,65,0.143,1.4,22.71,3.29
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 15:00,66,0.237,1.637,21.84,2.79
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 16:00,67,0.328,1.965,21.29,3.06
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 17:00,68,0.233,2.198,21.16,3.46
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 18:00,69,0.344,2.542,21.01,3.85
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 19:00,70,0.702,3.244,20.76,3.72
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 20:00,71,0.986,4.23,20.65,3.15
-Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 21:00,72,0.659,4.889,20.7,3.62
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-29 22:00,1,0.109,0.109,23.74,0.23
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-29 23:00,2,0.0,0.109,23.52,1.82
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 00:00,3,0.01,0.119,23.51,1.33
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 01:00,4,0.055,0.174,23.08,1.45
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 02:00,5,0.013,0.187,22.91,1.24
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 03:00,6,0.003,0.19,22.63,0.9
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 04:00,7,0.0,0.19,22.51,1.33
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 05:00,8,0.0,0.19,22.4,1.27
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 06:00,9,0.002,0.192,22.52,1.22
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 07:00,10,0.021,0.213,23.3,0.97
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 08:00,11,0.013,0.226,24.47,1.35
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 09:00,12,0.006,0.232,26.8,2.64
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 10:00,13,0.001,0.233,28.77,3.0
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 11:00,14,0.0,0.233,30.02,3.28
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 12:00,15,0.0,0.233,31.0,3.63
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 13:00,16,0.0,0.233,31.16,4.06
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 14:00,17,0.0,0.233,30.99,4.03
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 15:00,18,0.0,0.233,31.19,3.86
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 16:00,19,0.0,0.233,31.1,3.74
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 17:00,20,0.0,0.233,30.29,4.0
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 18:00,21,0.0,0.233,29.41,3.63
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 19:00,22,0.0,0.233,28.17,2.98
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 20:00,23,0.0,0.233,27.11,2.53
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 21:00,24,0.0,0.233,26.42,2.44
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 22:00,25,0.0,0.233,26.0,1.98
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 23:00,26,0.0,0.233,25.74,0.84
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 00:00,27,0.0,0.233,25.53,0.35
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 01:00,28,0.001,0.234,25.01,0.58
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 02:00,29,0.001,0.235,24.59,1.39
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 03:00,30,0.0,0.235,24.4,1.82
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 04:00,31,0.001,0.236,24.29,2.13
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 05:00,32,0.0,0.236,24.2,2.8
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 06:00,33,0.001,0.237,23.89,2.97
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 07:00,34,0.049,0.286,25.03,3.53
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 08:00,35,0.089,0.375,25.59,2.96
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 09:00,36,0.081,0.456,26.15,3.72
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 10:00,37,0.051,0.507,27.06,3.91
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 11:00,38,0.004,0.511,28.19,4.04
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 12:00,39,0.002,0.513,28.51,4.07
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 13:00,40,0.0,0.513,29.51,4.74
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 14:00,41,0.0,0.513,29.69,4.37
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 15:00,42,0.0,0.513,29.52,4.36
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 16:00,43,0.0,0.513,28.68,4.92
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 17:00,44,0.0,0.513,27.44,4.75
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 18:00,45,0.002,0.515,25.79,4.55
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 19:00,46,0.0,0.515,24.86,3.61
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 20:00,47,0.0,0.515,24.25,2.58
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 21:00,48,0.006,0.521,24.07,2.31
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 22:00,49,0.026,0.547,24.02,2.14
-Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 23:00,50,0.062,0.609,23.9,1.87
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 00:00,51,0.044,0.653,23.8,1.55
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 01:00,52,0.002,0.655,23.7,1.77
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 02:00,53,0.002,0.657,23.5,1.84
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 03:00,54,0.0,0.657,23.35,1.96
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 04:00,55,0.0,0.657,23.2,2.01
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 05:00,56,0.0,0.657,22.95,2.35
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 06:00,57,0.0,0.657,22.64,2.09
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 07:00,58,0.025,0.682,23.49,1.83
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 08:00,59,0.033,0.715,24.89,1.14
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 09:00,60,0.091,0.806,26.39,1.63
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 10:00,61,0.118,0.924,26.68,2.18
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 11:00,62,0.115,1.039,26.78,2.5
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 12:00,63,0.143,1.182,26.53,2.99
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 13:00,64,0.064,1.246,26.42,2.81
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 14:00,65,0.03,1.276,26.37,3.16
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 15:00,66,0.17,1.446,25.5,3.18
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 16:00,67,0.503,1.949,24.8,3.5
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 17:00,68,0.558,2.507,24.47,3.45
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 18:00,69,0.253,2.76,24.24,3.76
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 19:00,70,0.035,2.795,23.92,3.78
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 20:00,71,0.132,2.927,23.72,2.63
-Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 21:00,72,0.675,3.602,23.57,2.97
+Bacia Hidrográfica do Palmital,2,2026-12-30 22:00,1,0.0,0.0,26.51,4.23
+Bacia Hidrográfica do Palmital,2,2026-12-30 23:00,2,0.0,0.0,27.03,3.96
+Bacia Hidrográfica do Palmital,2,2026-12-31 00:00,3,0.0,0.0,27.3,4.98
+Bacia Hidrográfica do Palmital,2,2026-12-31 01:00,4,0.0,0.0,27.47,5.11
+Bacia Hidrográfica do Palmital,2,2026-12-31 02:00,5,0.0,0.0,25.77,4.33
+Bacia Hidrográfica do Palmital,2,2026-12-31 03:00,6,0.0,0.0,24.32,4.22
+Bacia Hidrográfica do Palmital,2,2026-12-31 04:00,7,0.0,0.0,23.34,4.09
+Bacia Hidrográfica do Palmital,2,2026-12-31 05:00,8,0.0,0.0,22.84,3.86
+Bacia Hidrográfica do Palmital,2,2026-12-31 06:00,9,0.0,0.0,22.05,3.44
+Bacia Hidrográfica do Palmital,2,2026-12-31 07:00,10,0.0,0.0,25.26,1.99
+Bacia Hidrográfica do Palmital,2,2026-12-31 08:00,11,0.0,0.0,26.81,3.3
+Bacia Hidrográfica do Palmital,2,2026-12-31 09:00,12,0.0,0.0,27.52,3.62
+Bacia Hidrográfica do Palmital,2,2026-12-31 10:00,13,0.002,0.002,27.85,4.32
+Bacia Hidrográfica do Palmital,2,2026-12-31 11:00,14,0.206,0.208,27.7,4.99
+Bacia Hidrográfica do Palmital,2,2026-12-31 12:00,15,0.058,0.266,24.9,4.85
+Bacia Hidrográfica do Palmital,2,2026-12-31 13:00,16,0.02,0.286,25.79,3.03
+Bacia Hidrográfica do Palmital,2,2026-12-31 14:00,17,0.012,0.298,25.42,4.37
+Bacia Hidrográfica do Palmital,2,2026-12-31 15:00,18,0.045,0.343,25.83,4.47
+Bacia Hidrográfica do Palmital,2,2026-12-31 16:00,19,0.013,0.356,24.32,4.66
+Bacia Hidrográfica do Palmital,2,2026-12-31 17:00,20,0.013,0.369,24.09,3.87
+Bacia Hidrográfica do Palmital,2,2026-12-31 18:00,21,0.0,0.369,23.45,4.59
+Bacia Hidrográfica do Palmital,2,2026-12-31 19:00,22,0.086,0.455,22.55,3.16
+Bacia Hidrográfica do Palmital,2,2026-12-31 20:00,23,0.0,0.455,21.63,2.12
+Bacia Hidrográfica do Palmital,2,2026-12-31 21:00,24,0.0,0.455,21.22,2.22
+Bacia Hidrográfica do Palmital,2,2026-12-31 22:00,25,0.013,0.468,21.02,2.19
+Bacia Hidrográfica do Palmital,2,2026-12-31 23:00,26,0.046,0.514,21.16,2.12
+Bacia Hidrográfica do Palmital,2,2027-01-01 00:00,27,0.083,0.597,21.28,1.8
+Bacia Hidrográfica do Palmital,2,2027-01-01 01:00,28,0.175,0.772,21.14,1.47
+Bacia Hidrográfica do Palmital,2,2027-01-01 02:00,29,0.141,0.913,20.93,1.44
+Bacia Hidrográfica do Palmital,2,2027-01-01 03:00,30,0.082,0.995,20.81,1.57
+Bacia Hidrográfica do Palmital,2,2027-01-01 04:00,31,0.022,1.017,20.75,1.51
+Bacia Hidrográfica do Palmital,2,2027-01-01 05:00,32,0.0,1.017,20.47,1.9
+Bacia Hidrográfica do Palmital,2,2027-01-01 06:00,33,0.0,1.017,20.11,2.11
+Bacia Hidrográfica do Palmital,2,2027-01-01 07:00,34,0.004,1.021,21.55,1.3
+Bacia Hidrográfica do Palmital,2,2027-01-01 08:00,35,0.025,1.046,22.96,0.88
+Bacia Hidrográfica do Palmital,2,2027-01-01 09:00,36,0.087,1.133,24.52,1.51
+Bacia Hidrográfica do Palmital,2,2027-01-01 10:00,37,0.129,1.262,25.32,1.87
+Bacia Hidrográfica do Palmital,2,2027-01-01 11:00,38,0.129,1.391,25.62,2.16
+Bacia Hidrográfica do Palmital,2,2027-01-01 12:00,39,0.077,1.468,25.61,2.87
+Bacia Hidrográfica do Palmital,2,2027-01-01 13:00,40,0.029,1.497,24.97,3.02
+Bacia Hidrográfica do Palmital,2,2027-01-01 14:00,41,0.079,1.576,24.53,2.84
+Bacia Hidrográfica do Palmital,2,2027-01-01 15:00,42,0.271,1.847,23.4,2.85
+Bacia Hidrográfica do Palmital,2,2027-01-01 16:00,43,0.322,2.169,22.73,2.31
+Bacia Hidrográfica do Palmital,2,2027-01-01 17:00,44,0.317,2.486,22.3,1.86
+Bacia Hidrográfica do Palmital,2,2027-01-01 18:00,45,0.236,2.722,22.0,2.03
+Bacia Hidrográfica do Palmital,2,2027-01-01 19:00,46,0.172,2.894,21.76,2.04
+Bacia Hidrográfica do Palmital,2,2027-01-01 20:00,47,0.156,3.05,21.6,2.03
+Bacia Hidrográfica do Palmital,2,2027-01-01 21:00,48,0.226,3.276,21.55,2.05
+Bacia Hidrográfica do Palmital,2,2027-01-01 22:00,49,0.229,3.505,21.51,2.21
+Bacia Hidrográfica do Palmital,2,2027-01-01 23:00,50,0.263,3.768,21.51,1.84
+Bacia Hidrográfica do Palmital,2,2027-01-02 00:00,51,0.513,4.281,21.55,1.46
+Bacia Hidrográfica do Palmital,2,2027-01-02 01:00,52,0.315,4.596,21.52,1.02
+Bacia Hidrográfica do Palmital,2,2027-01-02 02:00,53,0.122,4.718,21.44,0.81
+Bacia Hidrográfica do Palmital,2,2027-01-02 03:00,54,0.15,4.868,21.35,1.25
+Bacia Hidrográfica do Palmital,2,2027-01-02 04:00,55,0.216,5.084,21.41,1.6
+Bacia Hidrográfica do Palmital,2,2027-01-02 05:00,56,0.051,5.135,21.44,1.95
+Bacia Hidrográfica do Palmital,2,2027-01-02 06:00,57,0.014,5.149,21.24,1.88
+Bacia Hidrográfica do Palmital,2,2027-01-02 07:00,58,0.084,5.233,22.08,2.1
+Bacia Hidrográfica do Palmital,2,2027-01-02 08:00,59,0.237,5.47,23.18,2.39
+Bacia Hidrográfica do Palmital,2,2027-01-02 09:00,60,0.443,5.913,22.76,2.75
+Bacia Hidrográfica do Palmital,2,2027-01-02 10:00,61,0.133,6.046,23.74,3.17
+Bacia Hidrográfica do Palmital,2,2027-01-02 11:00,62,0.272,6.318,24.2,3.36
+Bacia Hidrográfica do Palmital,2,2027-01-02 12:00,63,4.38,10.698,23.47,2.91
+Bacia Hidrográfica do Palmital,2,2027-01-02 13:00,64,3.925,14.623,22.89,1.46
+Bacia Hidrográfica do Palmital,2,2027-01-02 14:00,65,0.166,14.789,23.23,2.21
+Bacia Hidrográfica do Palmital,2,2027-01-02 15:00,66,0.258,15.047,23.9,2.55
+Bacia Hidrográfica do Palmital,2,2027-01-02 16:00,67,1.003,16.05,23.76,1.76
+Bacia Hidrográfica do Palmital,2,2027-01-02 17:00,68,0.23,16.28,23.41,2.71
+Bacia Hidrográfica do Palmital,2,2027-01-02 18:00,69,0.666,16.946,22.79,1.96
+Bacia Hidrográfica do Palmital,2,2027-01-02 19:00,70,3.643,20.589,21.95,1.45
+Bacia Hidrográfica do Palmital,2,2027-01-02 20:00,71,0.366,20.955,21.63,1.8
+Bacia Hidrográfica do Palmital,2,2027-01-02 21:00,72,0.083,21.038,21.57,2.04
+Bacias independentes da vertente leste,3,2026-12-30 22:00,1,0.0,0.0,25.82,1.84
+Bacias independentes da vertente leste,3,2026-12-30 23:00,2,0.0,0.0,25.38,2.21
+Bacias independentes da vertente leste,3,2026-12-31 00:00,3,0.0,0.0,25.31,2.63
+Bacias independentes da vertente leste,3,2026-12-31 01:00,4,0.002,0.002,27.05,5.87
+Bacias independentes da vertente leste,3,2026-12-31 02:00,5,0.0,0.002,26.98,6.1
+Bacias independentes da vertente leste,3,2026-12-31 03:00,6,0.0,0.002,25.69,4.65
+Bacias independentes da vertente leste,3,2026-12-31 04:00,7,0.0,0.002,24.99,4.46
+Bacias independentes da vertente leste,3,2026-12-31 05:00,8,0.0,0.002,24.36,4.24
+Bacias independentes da vertente leste,3,2026-12-31 06:00,9,0.0,0.002,23.64,3.63
+Bacias independentes da vertente leste,3,2026-12-31 07:00,10,0.0,0.002,25.57,3.24
+Bacias independentes da vertente leste,3,2026-12-31 08:00,11,0.0,0.002,27.21,3.78
+Bacias independentes da vertente leste,3,2026-12-31 09:00,12,0.0,0.002,27.97,3.1
+Bacias independentes da vertente leste,3,2026-12-31 10:00,13,0.015,0.017,28.06,5.34
+Bacias independentes da vertente leste,3,2026-12-31 11:00,14,0.092,0.109,26.76,7.65
+Bacias independentes da vertente leste,3,2026-12-31 12:00,15,0.001,0.11,26.77,6.05
+Bacias independentes da vertente leste,3,2026-12-31 13:00,16,0.002,0.112,26.89,4.97
+Bacias independentes da vertente leste,3,2026-12-31 14:00,17,0.001,0.113,26.42,5.31
+Bacias independentes da vertente leste,3,2026-12-31 15:00,18,0.003,0.116,26.31,5.5
+Bacias independentes da vertente leste,3,2026-12-31 16:00,19,0.001,0.117,25.9,5.29
+Bacias independentes da vertente leste,3,2026-12-31 17:00,20,0.001,0.118,25.71,4.64
+Bacias independentes da vertente leste,3,2026-12-31 18:00,21,0.003,0.121,25.1,5.43
+Bacias independentes da vertente leste,3,2026-12-31 19:00,22,0.013,0.134,24.46,3.42
+Bacias independentes da vertente leste,3,2026-12-31 20:00,23,0.0,0.134,23.95,2.79
+Bacias independentes da vertente leste,3,2026-12-31 21:00,24,0.001,0.135,23.84,3.11
+Bacias independentes da vertente leste,3,2026-12-31 22:00,25,0.013,0.148,23.82,3.24
+Bacias independentes da vertente leste,3,2026-12-31 23:00,26,0.041,0.189,23.58,3.0
+Bacias independentes da vertente leste,3,2027-01-01 00:00,27,0.076,0.265,23.59,2.44
+Bacias independentes da vertente leste,3,2027-01-01 01:00,28,0.126,0.391,23.5,1.98
+Bacias independentes da vertente leste,3,2027-01-01 02:00,29,0.17,0.561,23.25,1.77
+Bacias independentes da vertente leste,3,2027-01-01 03:00,30,0.147,0.708,22.95,2.08
+Bacias independentes da vertente leste,3,2027-01-01 04:00,31,0.085,0.793,22.76,2.28
+Bacias independentes da vertente leste,3,2027-01-01 05:00,32,0.012,0.805,22.76,2.31
+Bacias independentes da vertente leste,3,2027-01-01 06:00,33,0.0,0.805,22.56,2.47
+Bacias independentes da vertente leste,3,2027-01-01 07:00,34,0.001,0.806,23.12,2.44
+Bacias independentes da vertente leste,3,2027-01-01 08:00,35,0.012,0.818,24.13,1.44
+Bacias independentes da vertente leste,3,2027-01-01 09:00,36,0.042,0.86,25.33,1.06
+Bacias independentes da vertente leste,3,2027-01-01 10:00,37,0.12,0.98,26.38,1.73
+Bacias independentes da vertente leste,3,2027-01-01 11:00,38,0.082,1.062,26.53,2.36
+Bacias independentes da vertente leste,3,2027-01-01 12:00,39,0.069,1.131,26.23,2.98
+Bacias independentes da vertente leste,3,2027-01-01 13:00,40,0.052,1.183,26.19,3.14
+Bacias independentes da vertente leste,3,2027-01-01 14:00,41,0.03,1.213,25.94,3.24
+Bacias independentes da vertente leste,3,2027-01-01 15:00,42,0.059,1.272,25.42,3.29
+Bacias independentes da vertente leste,3,2027-01-01 16:00,43,0.182,1.454,24.78,2.98
+Bacias independentes da vertente leste,3,2027-01-01 17:00,44,0.246,1.7,24.27,2.46
+Bacias independentes da vertente leste,3,2027-01-01 18:00,45,0.208,1.908,23.88,2.3
+Bacias independentes da vertente leste,3,2027-01-01 19:00,46,0.188,2.096,23.54,2.47
+Bacias independentes da vertente leste,3,2027-01-01 20:00,47,0.204,2.3,23.33,2.53
+Bacias independentes da vertente leste,3,2027-01-01 21:00,48,0.211,2.511,23.35,2.37
+Bacias independentes da vertente leste,3,2027-01-01 22:00,49,0.41,2.921,23.35,2.6
+Bacias independentes da vertente leste,3,2027-01-01 23:00,50,0.259,3.18,23.43,2.44
+Bacias independentes da vertente leste,3,2027-01-02 00:00,51,0.272,3.452,23.49,1.8
+Bacias independentes da vertente leste,3,2027-01-02 01:00,52,0.207,3.659,23.54,1.33
+Bacias independentes da vertente leste,3,2027-01-02 02:00,53,0.241,3.9,23.51,1.23
+Bacias independentes da vertente leste,3,2027-01-02 03:00,54,0.34,4.24,23.44,1.17
+Bacias independentes da vertente leste,3,2027-01-02 04:00,55,0.241,4.481,23.42,1.54
+Bacias independentes da vertente leste,3,2027-01-02 05:00,56,0.067,4.548,23.42,1.94
+Bacias independentes da vertente leste,3,2027-01-02 06:00,57,1.058,5.606,23.25,1.89
+Bacias independentes da vertente leste,3,2027-01-02 07:00,58,0.218,5.824,23.7,2.18
+Bacias independentes da vertente leste,3,2027-01-02 08:00,59,0.83,6.654,24.36,2.47
+Bacias independentes da vertente leste,3,2027-01-02 09:00,60,2.066,8.72,24.25,2.36
+Bacias independentes da vertente leste,3,2027-01-02 10:00,61,1.041,9.761,24.39,3.47
+Bacias independentes da vertente leste,3,2027-01-02 11:00,62,0.301,10.062,25.29,3.64
+Bacias independentes da vertente leste,3,2027-01-02 12:00,63,2.008,12.07,25.51,2.86
+Bacias independentes da vertente leste,3,2027-01-02 13:00,64,2.94,15.01,25.07,1.96
+Bacias independentes da vertente leste,3,2027-01-02 14:00,65,0.041,15.051,25.11,2.5
+Bacias independentes da vertente leste,3,2027-01-02 15:00,66,0.041,15.092,25.68,3.08
+Bacias independentes da vertente leste,3,2027-01-02 16:00,67,1.6,16.692,25.33,2.25
+Bacias independentes da vertente leste,3,2027-01-02 17:00,68,0.924,17.616,24.73,3.12
+Bacias independentes da vertente leste,3,2027-01-02 18:00,69,0.957,18.573,24.42,2.11
+Bacias independentes da vertente leste,3,2027-01-02 19:00,70,5.288,23.861,23.61,1.7
+Bacias independentes da vertente leste,3,2027-01-02 20:00,71,0.991,24.852,23.48,2.1
+Bacias independentes da vertente leste,3,2027-01-02 21:00,72,0.358,25.21,23.52,2.27
+Bacia Hidrográfica da vertente sul,5,2026-12-30 22:00,1,0.0,0.0,25.77,2.39
+Bacia Hidrográfica da vertente sul,5,2026-12-30 23:00,2,0.0,0.0,25.36,2.65
+Bacia Hidrográfica da vertente sul,5,2026-12-31 00:00,3,0.004,0.004,25.47,3.0
+Bacia Hidrográfica da vertente sul,5,2026-12-31 01:00,4,0.0,0.004,27.17,5.28
+Bacia Hidrográfica da vertente sul,5,2026-12-31 02:00,5,0.001,0.005,26.0,4.71
+Bacia Hidrográfica da vertente sul,5,2026-12-31 03:00,6,0.0,0.005,24.55,3.32
+Bacia Hidrográfica da vertente sul,5,2026-12-31 04:00,7,0.0,0.005,24.0,3.39
+Bacia Hidrográfica da vertente sul,5,2026-12-31 05:00,8,0.0,0.005,23.49,3.4
+Bacia Hidrográfica da vertente sul,5,2026-12-31 06:00,9,0.0,0.005,22.96,3.17
+Bacia Hidrográfica da vertente sul,5,2026-12-31 07:00,10,0.0,0.005,25.18,2.68
+Bacia Hidrográfica da vertente sul,5,2026-12-31 08:00,11,0.0,0.005,27.18,3.29
+Bacia Hidrográfica da vertente sul,5,2026-12-31 09:00,12,0.0,0.005,28.18,2.45
+Bacia Hidrográfica da vertente sul,5,2026-12-31 10:00,13,0.049,0.054,28.46,4.88
+Bacia Hidrográfica da vertente sul,5,2026-12-31 11:00,14,0.076,0.13,26.65,6.4
+Bacia Hidrográfica da vertente sul,5,2026-12-31 12:00,15,0.003,0.133,27.51,4.69
+Bacia Hidrográfica da vertente sul,5,2026-12-31 13:00,16,0.001,0.134,27.25,4.48
+Bacia Hidrográfica da vertente sul,5,2026-12-31 14:00,17,0.001,0.135,26.83,4.76
+Bacia Hidrográfica da vertente sul,5,2026-12-31 15:00,18,0.003,0.138,26.57,4.97
+Bacia Hidrográfica da vertente sul,5,2026-12-31 16:00,19,0.0,0.138,25.98,4.81
+Bacia Hidrográfica da vertente sul,5,2026-12-31 17:00,20,0.0,0.138,25.81,4.3
+Bacia Hidrográfica da vertente sul,5,2026-12-31 18:00,21,0.012,0.15,24.96,5.01
+Bacia Hidrográfica da vertente sul,5,2026-12-31 19:00,22,0.233,0.383,24.2,2.74
+Bacia Hidrográfica da vertente sul,5,2026-12-31 20:00,23,0.0,0.383,23.66,2.16
+Bacia Hidrográfica da vertente sul,5,2026-12-31 21:00,24,0.001,0.384,23.42,2.59
+Bacia Hidrográfica da vertente sul,5,2026-12-31 22:00,25,0.012,0.396,23.35,2.49
+Bacia Hidrográfica da vertente sul,5,2026-12-31 23:00,26,0.04,0.436,23.1,2.24
+Bacia Hidrográfica da vertente sul,5,2027-01-01 00:00,27,0.097,0.533,23.08,1.75
+Bacia Hidrográfica da vertente sul,5,2027-01-01 01:00,28,0.261,0.794,22.84,1.79
+Bacia Hidrográfica da vertente sul,5,2027-01-01 02:00,29,0.359,1.153,22.47,1.9
+Bacia Hidrográfica da vertente sul,5,2027-01-01 03:00,30,0.245,1.398,22.27,2.07
+Bacia Hidrográfica da vertente sul,5,2027-01-01 04:00,31,0.093,1.491,22.25,1.99
+Bacia Hidrográfica da vertente sul,5,2027-01-01 05:00,32,0.015,1.506,22.27,2.26
+Bacia Hidrográfica da vertente sul,5,2027-01-01 06:00,33,0.004,1.51,22.17,2.35
+Bacia Hidrográfica da vertente sul,5,2027-01-01 07:00,34,0.002,1.512,22.56,2.16
+Bacia Hidrográfica da vertente sul,5,2027-01-01 08:00,35,0.059,1.571,23.89,1.12
+Bacia Hidrográfica da vertente sul,5,2027-01-01 09:00,36,0.16,1.731,25.24,0.88
+Bacia Hidrográfica da vertente sul,5,2027-01-01 10:00,37,0.2,1.931,26.52,1.18
+Bacia Hidrográfica da vertente sul,5,2027-01-01 11:00,38,0.103,2.034,26.2,2.44
+Bacia Hidrográfica da vertente sul,5,2027-01-01 12:00,39,0.142,2.176,26.28,2.41
+Bacia Hidrográfica da vertente sul,5,2027-01-01 13:00,40,0.069,2.245,25.89,2.83
+Bacia Hidrográfica da vertente sul,5,2027-01-01 14:00,41,0.06,2.305,25.45,2.9
+Bacia Hidrográfica da vertente sul,5,2027-01-01 15:00,42,0.134,2.439,24.94,2.85
+Bacia Hidrográfica da vertente sul,5,2027-01-01 16:00,43,0.336,2.775,24.22,2.75
+Bacia Hidrográfica da vertente sul,5,2027-01-01 17:00,44,0.381,3.156,23.61,2.59
+Bacia Hidrográfica da vertente sul,5,2027-01-01 18:00,45,0.252,3.408,23.34,2.43
+Bacia Hidrográfica da vertente sul,5,2027-01-01 19:00,46,0.177,3.585,23.1,2.55
+Bacia Hidrográfica da vertente sul,5,2027-01-01 20:00,47,0.159,3.744,22.9,2.54
+Bacia Hidrográfica da vertente sul,5,2027-01-01 21:00,48,0.183,3.927,22.89,2.25
+Bacia Hidrográfica da vertente sul,5,2027-01-01 22:00,49,0.334,4.261,22.93,2.28
+Bacia Hidrográfica da vertente sul,5,2027-01-01 23:00,50,0.167,4.428,22.96,1.86
+Bacia Hidrográfica da vertente sul,5,2027-01-02 00:00,51,0.307,4.735,22.98,1.54
+Bacia Hidrográfica da vertente sul,5,2027-01-02 01:00,52,0.265,5.0,22.95,1.2
+Bacia Hidrográfica da vertente sul,5,2027-01-02 02:00,53,0.143,5.143,22.93,1.48
+Bacia Hidrográfica da vertente sul,5,2027-01-02 03:00,54,0.144,5.287,22.92,1.5
+Bacia Hidrográfica da vertente sul,5,2027-01-02 04:00,55,0.229,5.516,22.86,1.7
+Bacia Hidrográfica da vertente sul,5,2027-01-02 05:00,56,0.051,5.567,22.9,1.78
+Bacia Hidrográfica da vertente sul,5,2027-01-02 06:00,57,0.086,5.653,22.81,1.52
+Bacia Hidrográfica da vertente sul,5,2027-01-02 07:00,58,0.052,5.705,23.43,1.92
+Bacia Hidrográfica da vertente sul,5,2027-01-02 08:00,59,0.297,6.002,24.21,2.25
+Bacia Hidrográfica da vertente sul,5,2027-01-02 09:00,60,2.051,8.053,24.12,2.29
+Bacia Hidrográfica da vertente sul,5,2027-01-02 10:00,61,1.301,9.354,24.0,3.0
+Bacia Hidrográfica da vertente sul,5,2027-01-02 11:00,62,0.388,9.742,24.76,3.28
+Bacia Hidrográfica da vertente sul,5,2027-01-02 12:00,63,1.264,11.006,25.54,2.41
+Bacia Hidrográfica da vertente sul,5,2027-01-02 13:00,64,1.306,12.312,25.21,1.68
+Bacia Hidrográfica da vertente sul,5,2027-01-02 14:00,65,0.34,12.652,25.47,2.74
+Bacia Hidrográfica da vertente sul,5,2027-01-02 15:00,66,0.049,12.701,26.18,3.01
+Bacia Hidrográfica da vertente sul,5,2027-01-02 16:00,67,1.325,14.026,25.64,2.27
+Bacia Hidrográfica da vertente sul,5,2027-01-02 17:00,68,1.385,15.411,24.65,2.98
+Bacia Hidrográfica da vertente sul,5,2027-01-02 18:00,69,0.568,15.979,24.24,1.99
+Bacia Hidrográfica da vertente sul,5,2027-01-02 19:00,70,5.175,21.154,23.5,1.51
+Bacia Hidrográfica da vertente sul,5,2027-01-02 20:00,71,1.155,22.309,23.29,2.1
+Bacia Hidrográfica da vertente sul,5,2027-01-02 21:00,72,0.229,22.538,23.12,2.36
+Bacia Hidrográfica do Piraí,6,2026-12-30 22:00,1,0.0,0.0,25.64,3.08
+Bacia Hidrográfica do Piraí,6,2026-12-30 23:00,2,0.0,0.0,25.91,3.31
+Bacia Hidrográfica do Piraí,6,2026-12-31 00:00,3,0.001,0.001,26.64,4.26
+Bacia Hidrográfica do Piraí,6,2026-12-31 01:00,4,0.0,0.001,26.58,5.05
+Bacia Hidrográfica do Piraí,6,2026-12-31 02:00,5,0.0,0.001,24.96,4.66
+Bacia Hidrográfica do Piraí,6,2026-12-31 03:00,6,0.0,0.001,23.4,2.82
+Bacia Hidrográfica do Piraí,6,2026-12-31 04:00,7,0.0,0.001,22.35,2.57
+Bacia Hidrográfica do Piraí,6,2026-12-31 05:00,8,0.0,0.001,21.77,2.71
+Bacia Hidrográfica do Piraí,6,2026-12-31 06:00,9,0.0,0.001,21.38,2.49
+Bacia Hidrográfica do Piraí,6,2026-12-31 07:00,10,0.0,0.001,24.5,1.36
+Bacia Hidrográfica do Piraí,6,2026-12-31 08:00,11,0.0,0.001,26.44,2.51
+Bacia Hidrográfica do Piraí,6,2026-12-31 09:00,12,0.0,0.001,27.5,2.42
+Bacia Hidrográfica do Piraí,6,2026-12-31 10:00,13,0.047,0.048,27.94,4.21
+Bacia Hidrográfica do Piraí,6,2026-12-31 11:00,14,0.086,0.134,26.72,5.12
+Bacia Hidrográfica do Piraí,6,2026-12-31 12:00,15,0.016,0.15,26.39,3.73
+Bacia Hidrográfica do Piraí,6,2026-12-31 13:00,16,0.018,0.168,27.65,4.1
+Bacia Hidrográfica do Piraí,6,2026-12-31 14:00,17,0.008,0.176,26.66,5.11
+Bacia Hidrográfica do Piraí,6,2026-12-31 15:00,18,0.005,0.181,26.05,5.21
+Bacia Hidrográfica do Piraí,6,2026-12-31 16:00,19,0.002,0.183,25.26,5.04
+Bacia Hidrográfica do Piraí,6,2026-12-31 17:00,20,0.003,0.186,24.88,4.35
+Bacia Hidrográfica do Piraí,6,2026-12-31 18:00,21,0.16,0.346,24.1,4.74
+Bacia Hidrográfica do Piraí,6,2026-12-31 19:00,22,0.9,1.246,23.08,2.65
+Bacia Hidrográfica do Piraí,6,2026-12-31 20:00,23,0.0,1.246,22.39,1.35
+Bacia Hidrográfica do Piraí,6,2026-12-31 21:00,24,0.0,1.246,22.32,1.6
+Bacia Hidrográfica do Piraí,6,2026-12-31 22:00,25,0.005,1.251,22.12,1.48
+Bacia Hidrográfica do Piraí,6,2026-12-31 23:00,26,0.035,1.286,22.0,1.45
+Bacia Hidrográfica do Piraí,6,2027-01-01 00:00,27,0.11,1.396,21.79,1.44
+Bacia Hidrográfica do Piraí,6,2027-01-01 01:00,28,0.252,1.648,21.52,1.34
+Bacia Hidrográfica do Piraí,6,2027-01-01 02:00,29,0.341,1.989,21.24,1.24
+Bacia Hidrográfica do Piraí,6,2027-01-01 03:00,30,0.36,2.349,21.07,1.13
+Bacia Hidrográfica do Piraí,6,2027-01-01 04:00,31,0.201,2.55,21.08,1.05
+Bacia Hidrográfica do Piraí,6,2027-01-01 05:00,32,0.149,2.699,21.12,1.23
+Bacia Hidrográfica do Piraí,6,2027-01-01 06:00,33,0.188,2.887,21.06,1.25
+Bacia Hidrográfica do Piraí,6,2027-01-01 07:00,34,0.131,3.018,21.41,1.18
+Bacia Hidrográfica do Piraí,6,2027-01-01 08:00,35,0.051,3.069,22.55,1.03
+Bacia Hidrográfica do Piraí,6,2027-01-01 09:00,36,0.124,3.193,24.07,1.24
+Bacia Hidrográfica do Piraí,6,2027-01-01 10:00,37,0.089,3.282,24.84,1.58
+Bacia Hidrográfica do Piraí,6,2027-01-01 11:00,38,0.122,3.404,25.34,2.03
+Bacia Hidrográfica do Piraí,6,2027-01-01 12:00,39,0.085,3.489,25.1,2.65
+Bacia Hidrográfica do Piraí,6,2027-01-01 13:00,40,0.08,3.569,24.52,2.97
+Bacia Hidrográfica do Piraí,6,2027-01-01 14:00,41,0.175,3.744,24.0,2.96
+Bacia Hidrográfica do Piraí,6,2027-01-01 15:00,42,0.347,4.091,23.2,2.87
+Bacia Hidrográfica do Piraí,6,2027-01-01 16:00,43,0.466,4.557,22.59,2.92
+Bacia Hidrográfica do Piraí,6,2027-01-01 17:00,44,0.487,5.044,22.33,2.43
+Bacia Hidrográfica do Piraí,6,2027-01-01 18:00,45,0.291,5.335,22.2,2.22
+Bacia Hidrográfica do Piraí,6,2027-01-01 19:00,46,0.184,5.519,22.03,2.24
+Bacia Hidrográfica do Piraí,6,2027-01-01 20:00,47,0.226,5.745,21.87,2.16
+Bacia Hidrográfica do Piraí,6,2027-01-01 21:00,48,0.278,6.023,21.85,2.03
+Bacia Hidrográfica do Piraí,6,2027-01-01 22:00,49,0.216,6.239,21.86,2.06
+Bacia Hidrográfica do Piraí,6,2027-01-01 23:00,50,0.472,6.711,21.86,1.59
+Bacia Hidrográfica do Piraí,6,2027-01-02 00:00,51,0.584,7.295,21.89,1.34
+Bacia Hidrográfica do Piraí,6,2027-01-02 01:00,52,0.191,7.486,21.95,1.14
+Bacia Hidrográfica do Piraí,6,2027-01-02 02:00,53,0.167,7.653,21.8,0.93
+Bacia Hidrográfica do Piraí,6,2027-01-02 03:00,54,0.152,7.805,21.76,1.2
+Bacia Hidrográfica do Piraí,6,2027-01-02 04:00,55,0.107,7.912,21.76,1.43
+Bacia Hidrográfica do Piraí,6,2027-01-02 05:00,56,0.126,8.038,21.69,1.39
+Bacia Hidrográfica do Piraí,6,2027-01-02 06:00,57,0.122,8.16,21.46,1.38
+Bacia Hidrográfica do Piraí,6,2027-01-02 07:00,58,0.144,8.304,22.51,1.7
+Bacia Hidrográfica do Piraí,6,2027-01-02 08:00,59,0.27,8.574,23.26,1.77
+Bacia Hidrográfica do Piraí,6,2027-01-02 09:00,60,2.03,10.604,22.96,2.13
+Bacia Hidrográfica do Piraí,6,2027-01-02 10:00,61,1.67,12.274,23.02,2.33
+Bacia Hidrográfica do Piraí,6,2027-01-02 11:00,62,0.435,12.709,23.55,2.59
+Bacia Hidrográfica do Piraí,6,2027-01-02 12:00,63,0.816,13.525,23.94,2.25
+Bacia Hidrográfica do Piraí,6,2027-01-02 13:00,64,0.346,13.871,24.57,1.69
+Bacia Hidrográfica do Piraí,6,2027-01-02 14:00,65,0.084,13.955,25.51,3.4
+Bacia Hidrográfica do Piraí,6,2027-01-02 15:00,66,0.23,14.185,26.06,3.3
+Bacia Hidrográfica do Piraí,6,2027-01-02 16:00,67,3.571,17.756,24.8,2.63
+Bacia Hidrográfica do Piraí,6,2027-01-02 17:00,68,0.634,18.39,23.84,2.91
+Bacia Hidrográfica do Piraí,6,2027-01-02 18:00,69,0.27,18.66,23.37,2.34
+Bacia Hidrográfica do Piraí,6,2027-01-02 19:00,70,4.29,22.95,22.52,1.52
+Bacia Hidrográfica do Piraí,6,2027-01-02 20:00,71,1.222,24.172,22.17,1.67
+Bacia Hidrográfica do Piraí,6,2027-01-02 21:00,72,0.144,24.316,21.97,2.0
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 22:00,1,0.0,0.0,25.46,4.32
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-30 23:00,2,0.0,0.0,26.01,5.25
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 00:00,3,0.0,0.0,26.32,5.87
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 01:00,4,0.002,0.002,24.83,4.6
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 02:00,5,0.0,0.002,23.47,4.64
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 03:00,6,0.0,0.002,22.31,4.54
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 04:00,7,0.0,0.002,21.38,4.15
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 05:00,8,0.0,0.002,20.93,3.66
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 06:00,9,0.0,0.002,20.39,3.19
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 07:00,10,0.0,0.002,23.78,0.34
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 08:00,11,0.0,0.002,25.07,2.47
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 09:00,12,0.0,0.002,25.74,2.7
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 10:00,13,0.001,0.003,26.46,3.33
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 11:00,14,0.067,0.07,26.93,3.63
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 12:00,15,0.029,0.099,23.73,4.17
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 13:00,16,0.022,0.121,26.14,3.94
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 14:00,17,0.071,0.192,26.38,4.92
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 15:00,18,0.025,0.217,24.0,6.12
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 16:00,19,0.02,0.237,23.68,5.65
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 17:00,20,0.023,0.26,22.41,4.79
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 18:00,21,1.102,1.362,21.62,4.48
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 19:00,22,1.329,2.691,20.72,3.45
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 20:00,23,0.002,2.693,20.13,2.71
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 21:00,24,0.001,2.694,20.0,2.66
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 22:00,25,0.001,2.695,19.75,2.22
+Bacia Hidrográfica do Itapocuzinho,7,2026-12-31 23:00,26,0.012,2.707,19.63,2.09
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 00:00,27,0.059,2.766,19.5,1.58
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 01:00,28,0.146,2.912,19.42,1.56
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 02:00,29,0.309,3.221,19.28,1.31
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 03:00,30,0.297,3.518,19.23,1.28
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 04:00,31,0.192,3.71,19.28,1.13
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 05:00,32,0.144,3.854,19.35,1.19
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 06:00,33,0.079,3.933,19.36,1.05
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 07:00,34,0.045,3.978,19.73,1.36
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 08:00,35,0.061,4.039,20.92,1.81
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 09:00,36,0.092,4.131,22.36,2.04
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 10:00,37,0.057,4.188,22.91,2.31
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 11:00,38,0.08,4.268,23.65,2.18
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 12:00,39,0.049,4.317,23.58,2.58
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 13:00,40,0.066,4.383,22.72,3.27
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 14:00,41,0.233,4.616,21.76,3.03
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 15:00,42,0.409,5.025,20.96,3.11
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 16:00,43,0.416,5.441,20.69,2.88
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 17:00,44,0.383,5.824,20.58,2.33
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 18:00,45,0.238,6.062,20.44,2.36
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 19:00,46,0.24,6.302,20.27,2.27
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 20:00,47,0.257,6.559,20.18,2.21
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 21:00,48,0.387,6.946,20.16,2.53
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 22:00,49,0.511,7.457,20.09,2.23
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-01 23:00,50,0.913,8.37,20.04,1.8
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 00:00,51,0.736,9.106,20.05,1.57
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 01:00,52,0.325,9.431,20.19,1.86
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 02:00,53,0.132,9.563,20.3,2.23
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 03:00,54,0.062,9.625,20.25,1.54
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 04:00,55,0.072,9.697,20.21,1.4
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 05:00,56,0.094,9.791,20.19,1.14
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 06:00,57,0.205,9.996,20.2,1.22
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 07:00,58,0.139,10.135,20.51,1.65
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 08:00,59,0.138,10.273,20.82,1.27
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 09:00,60,1.153,11.426,20.76,1.99
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 10:00,61,0.343,11.769,21.84,2.35
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 11:00,62,0.336,12.105,21.81,2.28
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 12:00,63,0.657,12.762,21.83,2.05
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 13:00,64,0.908,13.67,22.43,2.57
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 14:00,65,0.056,13.726,24.09,3.91
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 15:00,66,1.756,15.482,24.11,3.92
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 16:00,67,4.462,19.944,22.55,2.93
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 17:00,68,0.05,19.994,21.97,3.29
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 18:00,69,0.102,20.096,21.53,2.95
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 19:00,70,3.23,23.326,20.7,2.07
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 20:00,71,0.581,23.907,20.31,1.68
+Bacia Hidrográfica do Itapocuzinho,7,2027-01-02 21:00,72,0.041,23.948,20.45,2.18
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 22:00,1,0.0,0.0,25.79,4.98
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-30 23:00,2,0.0,0.0,26.02,5.51
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 00:00,3,0.0,0.0,26.14,6.43
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 01:00,4,0.0,0.0,25.48,6.0
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 02:00,5,0.0,0.0,24.03,5.69
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 03:00,6,0.0,0.0,22.56,5.64
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 04:00,7,0.0,0.0,21.85,5.13
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 05:00,8,0.0,0.0,21.49,4.41
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 06:00,9,0.0,0.0,20.58,3.54
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 07:00,10,0.0,0.0,23.86,1.33
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 08:00,11,0.0,0.0,25.17,2.86
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 09:00,12,0.0,0.0,25.42,3.55
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 10:00,13,0.001,0.001,25.84,4.01
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 11:00,14,0.078,0.079,26.44,3.91
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 12:00,15,0.07,0.149,23.18,4.77
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 13:00,16,0.023,0.172,23.32,3.72
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 14:00,17,0.039,0.211,24.75,4.58
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 15:00,18,0.008,0.219,23.45,5.05
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 16:00,19,0.031,0.25,22.5,5.34
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 17:00,20,0.051,0.301,21.48,4.35
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 18:00,21,0.185,0.486,21.04,4.72
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 19:00,22,1.139,1.625,20.25,3.77
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 20:00,23,0.01,1.635,19.63,2.99
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 21:00,24,0.002,1.637,19.37,2.96
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 22:00,25,0.011,1.648,19.2,2.97
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2026-12-31 23:00,26,0.037,1.685,19.26,2.87
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 00:00,27,0.09,1.775,19.2,2.15
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 01:00,28,0.094,1.869,19.16,1.76
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 02:00,29,0.14,2.009,19.1,1.54
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 03:00,30,0.125,2.134,19.08,1.34
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 04:00,31,0.041,2.175,19.15,1.19
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 05:00,32,0.008,2.183,19.17,1.02
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 06:00,33,0.001,2.184,18.97,0.75
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 07:00,34,0.035,2.219,19.74,1.09
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 08:00,35,0.055,2.274,21.24,1.99
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 09:00,36,0.073,2.347,22.42,2.3
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 10:00,37,0.043,2.39,23.24,2.53
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 11:00,38,0.068,2.458,23.39,2.62
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 12:00,39,0.083,2.541,23.92,2.47
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 13:00,40,0.054,2.595,23.21,3.36
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 14:00,41,0.169,2.764,21.89,3.15
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 15:00,42,0.267,3.031,21.14,3.14
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 16:00,43,0.362,3.393,20.71,2.82
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 17:00,44,0.433,3.826,20.48,2.41
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 18:00,45,0.334,4.16,20.33,2.53
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 19:00,46,0.268,4.428,20.18,2.55
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 20:00,47,0.233,4.661,20.07,2.49
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 21:00,48,0.406,5.067,20.06,2.74
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 22:00,49,0.417,5.484,20.05,2.78
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-01 23:00,50,0.587,6.071,20.06,2.29
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 00:00,51,0.616,6.687,20.1,2.41
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 01:00,52,0.343,7.03,20.12,2.5
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 02:00,53,0.163,7.193,20.02,1.97
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 03:00,54,0.058,7.251,19.91,1.22
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 04:00,55,0.082,7.333,19.98,1.48
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 05:00,56,0.041,7.374,20.02,1.47
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 06:00,57,0.023,7.397,20.04,1.61
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 07:00,58,0.113,7.51,20.37,1.82
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 08:00,59,0.233,7.743,20.94,1.87
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 09:00,60,0.493,8.236,20.78,2.63
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 10:00,61,0.326,8.562,22.18,3.19
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 11:00,62,0.29,8.852,21.56,3.19
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 12:00,63,3.954,12.806,21.05,2.18
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 13:00,64,1.881,14.687,20.95,1.47
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 14:00,65,0.092,14.779,22.13,3.42
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 15:00,66,1.205,15.984,22.6,3.32
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 16:00,67,2.48,18.464,21.77,2.58
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 17:00,68,0.13,18.594,21.47,3.33
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 18:00,69,0.291,18.885,20.98,2.51
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 19:00,70,2.59,21.475,20.39,1.98
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 20:00,71,0.785,22.26,20.24,1.8
+Bacia Hidrográfica do Cubatão (sub-bacia),1,2027-01-02 21:00,72,0.031,22.291,20.24,2.42
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 22:00,1,0.0,0.0,26.19,2.66
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-30 23:00,2,0.0,0.0,25.99,2.67
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 00:00,3,0.003,0.003,26.38,2.99
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 01:00,4,0.0,0.003,27.25,5.23
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 02:00,5,0.001,0.004,25.88,5.03
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 03:00,6,0.0,0.004,24.44,2.97
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 04:00,7,0.0,0.004,23.66,2.89
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 05:00,8,0.0,0.004,23.16,2.89
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 06:00,9,0.0,0.004,22.64,2.63
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 07:00,10,0.0,0.004,24.96,1.91
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 08:00,11,0.0,0.004,27.03,3.03
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 09:00,12,0.0,0.004,28.17,2.23
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 10:00,13,0.02,0.024,28.88,4.02
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 11:00,14,0.125,0.149,27.01,5.75
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 12:00,15,0.007,0.156,27.48,3.93
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 13:00,16,0.002,0.158,27.98,4.08
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 14:00,17,0.0,0.158,27.02,4.63
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 15:00,18,0.001,0.159,26.73,4.8
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 16:00,19,0.0,0.159,25.92,4.57
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 17:00,20,0.0,0.159,25.73,4.02
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 18:00,21,0.027,0.186,24.95,4.66
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 19:00,22,0.594,0.78,24.18,2.92
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 20:00,23,0.0,0.78,23.74,2.17
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 21:00,24,0.001,0.781,23.51,2.48
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 22:00,25,0.021,0.802,23.22,2.32
+Bacia Hidrográfica do Rio Cachoeira,4,2026-12-31 23:00,26,0.069,0.871,23.05,1.96
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 00:00,27,0.15,1.021,22.87,1.59
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 01:00,28,0.292,1.313,22.51,1.72
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 02:00,29,0.335,1.648,22.13,1.7
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 03:00,30,0.255,1.903,21.93,1.67
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 04:00,31,0.088,1.991,21.94,1.55
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 05:00,32,0.022,2.013,21.97,1.88
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 06:00,33,0.015,2.028,21.84,2.0
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 07:00,34,0.01,2.038,22.28,1.76
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 08:00,35,0.038,2.076,23.67,0.93
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 09:00,36,0.12,2.196,25.01,0.94
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 10:00,37,0.167,2.363,26.03,1.2
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 11:00,38,0.141,2.504,26.46,2.25
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 12:00,39,0.148,2.652,26.22,2.47
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 13:00,40,0.125,2.777,25.68,2.73
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 14:00,41,0.13,2.907,25.1,2.77
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 15:00,42,0.236,3.143,24.49,2.69
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 16:00,43,0.458,3.601,23.82,2.9
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 17:00,44,0.564,4.165,23.25,2.71
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 18:00,45,0.313,4.478,23.06,2.46
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 19:00,46,0.146,4.624,22.87,2.52
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 20:00,47,0.145,4.769,22.68,2.57
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 21:00,48,0.182,4.951,22.62,2.21
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 22:00,49,0.264,5.215,22.59,2.19
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-01 23:00,50,0.249,5.464,22.59,1.6
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 00:00,51,0.337,5.801,22.61,1.26
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 01:00,52,0.218,6.019,22.63,0.75
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 02:00,53,0.219,6.238,22.6,1.04
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 03:00,54,0.131,6.369,22.51,1.44
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 04:00,55,0.167,6.536,22.5,1.62
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 05:00,56,0.092,6.628,22.5,1.54
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 06:00,57,0.03,6.658,22.43,1.34
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 07:00,58,0.053,6.711,23.2,1.83
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 08:00,59,0.198,6.909,24.04,1.93
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 09:00,60,1.945,8.854,23.76,2.28
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 10:00,61,1.365,10.219,23.68,2.41
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 11:00,62,0.297,10.516,24.69,2.97
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 12:00,63,0.783,11.299,25.02,2.2
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 13:00,64,0.414,11.713,24.97,1.33
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 14:00,65,0.145,11.858,25.6,2.93
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 15:00,66,0.074,11.932,26.43,3.02
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 16:00,67,1.798,13.73,25.69,2.41
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 17:00,68,0.818,14.548,24.79,3.04
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 18:00,69,0.332,14.88,24.18,2.14
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 19:00,70,3.777,18.657,23.46,1.56
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 20:00,71,1.175,19.832,23.24,1.89
+Bacia Hidrográfica do Rio Cachoeira,4,2027-01-02 21:00,72,0.111,19.943,23.03,2.22
